@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Relevé de compte</title>
+<style>
+                    body { font-family: Arial, sans-serif; margin: 30px; }
+                    table { border-collapse: collapse; }
+                    th, td { border: 1px solid #555; padding: 6px 10px; }
+                    th { background: #e6e6f5; }
+                    td.m { text-align: right; }
+                    .total { background: #f4f4f4; font-weight: bold; }
+                </style>
+</head>
+<body>
+<h1>Relevé de compte</h1>
+<ul>
+<li>RIB : 011112222333344445555666</li>
+<li>Date du relevé : 2021-11-10</li>
+<li>Solde : 14500</li>
+</ul>
+<h3>Opérations du 2021-01-01 au 2021-01-30</h3>
+<table width="80%">
+<tr>
+<th>Type</th>
+<th>Date</th>
+<th>Description</th>
+<th>Montant</th>
+</tr>
+<tr>
+<td>CREDIT</td>
+<td>2021-01-01</td>
+<td>Vers Espèce</td>
+<td class="m">9000</td>
+</tr>
+<tr>
+<td>DEBIT</td>
+<td>2021-01-11</td>
+<td>Chèque Guichet</td>
+<td class="m">3400</td>
+</tr>
+<tr>
+<td>DEBIT</td>
+<td>2021-01-15</td>
+<td>Prélèvement Assurance</td>
+<td class="m">120</td>
+</tr>
+<tr>
+<td>CREDIT</td>
+<td>2021-01-25</td>
+<td>Virement</td>
+<td class="m">70000</td>
+</tr>
+<tr class="total">
+<td colspan="3">Total des débits</td>
+<td class="m">3520</td>
+</tr>
+<tr class="total">
+<td colspan="3">Total des crédits</td>
+<td class="m">79000</td>
+</tr>
+</table>
+</body>
+</html>
